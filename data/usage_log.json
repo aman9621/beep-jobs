@@ -1,9 +1,9 @@
 {
   "summary": {
-    "totalCalls": 541,
-    "totalPromptTokens": 366557,
-    "totalCandidatesTokens": 25314,
-    "totalTokens": 391871
+    "totalCalls": 544,
+    "totalPromptTokens": 369579,
+    "totalCandidatesTokens": 25522,
+    "totalTokens": 395101
   },
   "calls": [
     {
@@ -2740,6 +2740,33 @@
       "promptTokens": 1100,
       "candidatesTokens": 68,
       "totalTokens": 1168,
+      "success": true
+    },
+    {
+      "timestamp": "2026-11-30T11:16:16.127Z",
+      "jobId": "gh-mongodb-7318466",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1062,
+      "candidatesTokens": 74,
+      "totalTokens": 1136,
+      "success": true
+    },
+    {
+      "timestamp": "2026-11-30T11:16:21.990Z",
+      "jobId": "gh-zscaler-5310378007",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1099,
+      "candidatesTokens": 69,
+      "totalTokens": 1168,
+      "success": true
+    },
+    {
+      "timestamp": "2026-11-30T11:16:27.661Z",
+      "jobId": "lever-cred-9db9ef42-d80c-4a80-a872-09d5c9f1a38e",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 861,
+      "candidatesTokens": 65,
+      "totalTokens": 926,
       "success": true
     }
   ]
