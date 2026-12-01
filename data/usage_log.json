@@ -1,9 +1,9 @@
 {
   "summary": {
-    "totalCalls": 544,
-    "totalPromptTokens": 369579,
-    "totalCandidatesTokens": 25522,
-    "totalTokens": 395101
+    "totalCalls": 551,
+    "totalPromptTokens": 377190,
+    "totalCandidatesTokens": 26066,
+    "totalTokens": 403256
   },
   "calls": [
     {
@@ -2767,6 +2767,69 @@
       "promptTokens": 861,
       "candidatesTokens": 65,
       "totalTokens": 926,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-01T18:52:21.335Z",
+      "jobId": "gh-mongodb-7318558",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1064,
+      "candidatesTokens": 81,
+      "totalTokens": 1145,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-01T18:52:27.171Z",
+      "jobId": "gh-airbnb-8300382",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1086,
+      "candidatesTokens": 80,
+      "totalTokens": 1166,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-01T18:52:32.905Z",
+      "jobId": "gh-zscaler-5297237007",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1108,
+      "candidatesTokens": 71,
+      "totalTokens": 1179,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-01T18:52:38.664Z",
+      "jobId": "gh-gitlab-8940982002",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1095,
+      "candidatesTokens": 76,
+      "totalTokens": 1171,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-01T18:52:46.592Z",
+      "jobId": "gh-razorpaysoftwareprivatelimited-4759115005",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1085,
+      "candidatesTokens": 67,
+      "totalTokens": 1152,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-01T18:52:52.329Z",
+      "jobId": "lever-paytm-7da888f0-9a71-4941-a0c9-db906eb89447",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1098,
+      "candidatesTokens": 85,
+      "totalTokens": 1183,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-01T18:52:58.072Z",
+      "jobId": "lever-paytm-36f0fe45-a771-4f97-aac1-0a9ca1d73f18",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1075,
+      "candidatesTokens": 84,
+      "totalTokens": 1159,
       "success": true
     }
   ]
