@@ -1,9 +1,9 @@
 {
   "summary": {
-    "totalCalls": 553,
-    "totalPromptTokens": 379375,
-    "totalCandidatesTokens": 26199,
-    "totalTokens": 405574
+    "totalCalls": 557,
+    "totalPromptTokens": 383769,
+    "totalCandidatesTokens": 26480,
+    "totalTokens": 410249
   },
   "calls": [
     {
@@ -2848,6 +2848,42 @@
       "promptTokens": 1085,
       "candidatesTokens": 67,
       "totalTokens": 1152,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-04T02:57:21.604Z",
+      "jobId": "gh-twilio-8334053",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1107,
+      "candidatesTokens": 64,
+      "totalTokens": 1171,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-04T02:57:27.277Z",
+      "jobId": "gh-netskope-8413629",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1108,
+      "candidatesTokens": 80,
+      "totalTokens": 1188,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-04T02:57:35.847Z",
+      "jobId": "gh-groww-5056757101",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1093,
+      "candidatesTokens": 69,
+      "totalTokens": 1162,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-04T02:57:42.827Z",
+      "jobId": "gh-razorpaysoftwareprivatelimited-4750978005",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1086,
+      "candidatesTokens": 68,
+      "totalTokens": 1154,
       "success": true
     }
   ]
