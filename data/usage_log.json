@@ -1,9 +1,9 @@
 {
   "summary": {
-    "totalCalls": 557,
-    "totalPromptTokens": 383769,
-    "totalCandidatesTokens": 26480,
-    "totalTokens": 410249
+    "totalCalls": 561,
+    "totalPromptTokens": 388115,
+    "totalCandidatesTokens": 26789,
+    "totalTokens": 414904
   },
   "calls": [
     {
@@ -2884,6 +2884,42 @@
       "promptTokens": 1086,
       "candidatesTokens": 68,
       "totalTokens": 1154,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-05T10:22:21.524Z",
+      "jobId": "gh-twilio-8346263",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1107,
+      "candidatesTokens": 63,
+      "totalTokens": 1170,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-05T10:22:28.745Z",
+      "jobId": "gh-datadog-7531575",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1089,
+      "candidatesTokens": 80,
+      "totalTokens": 1169,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-05T10:22:36.594Z",
+      "jobId": "gh-mongodb-7318466",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1062,
+      "candidatesTokens": 86,
+      "totalTokens": 1148,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-05T10:22:43.780Z",
+      "jobId": "gh-elastic-8435432",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1088,
+      "candidatesTokens": 80,
+      "totalTokens": 1168,
       "success": true
     }
   ]
