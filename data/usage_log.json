@@ -1,9 +1,9 @@
 {
   "summary": {
-    "totalCalls": 561,
-    "totalPromptTokens": 388115,
-    "totalCandidatesTokens": 26789,
-    "totalTokens": 414904
+    "totalCalls": 564,
+    "totalPromptTokens": 391343,
+    "totalCandidatesTokens": 27014,
+    "totalTokens": 418357
   },
   "calls": [
     {
@@ -2920,6 +2920,33 @@
       "promptTokens": 1088,
       "candidatesTokens": 80,
       "totalTokens": 1168,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-07T11:09:31.933Z",
+      "jobId": "gh-twilio-8334053",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1107,
+      "candidatesTokens": 59,
+      "totalTokens": 1166,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-07T11:09:37.996Z",
+      "jobId": "gh-mongodb-7318558",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1064,
+      "candidatesTokens": 81,
+      "totalTokens": 1145,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-07T11:09:43.539Z",
+      "jobId": "lever-paytm-c42f8700-4d2f-4278-9046-328c1a5ae923",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1057,
+      "candidatesTokens": 85,
+      "totalTokens": 1142,
       "success": true
     }
   ]
