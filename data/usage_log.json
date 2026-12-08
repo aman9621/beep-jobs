@@ -1,9 +1,9 @@
 {
   "summary": {
-    "totalCalls": 564,
-    "totalPromptTokens": 391343,
-    "totalCandidatesTokens": 27014,
-    "totalTokens": 418357
+    "totalCalls": 569,
+    "totalPromptTokens": 396777,
+    "totalCandidatesTokens": 27356,
+    "totalTokens": 424133
   },
   "calls": [
     {
@@ -2947,6 +2947,51 @@
       "promptTokens": 1057,
       "candidatesTokens": 85,
       "totalTokens": 1142,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-08T12:56:56.554Z",
+      "jobId": "gh-twilio-8346263",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1107,
+      "candidatesTokens": 59,
+      "totalTokens": 1166,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-08T12:57:05.214Z",
+      "jobId": "gh-airbnb-8440594",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1070,
+      "candidatesTokens": 80,
+      "totalTokens": 1150,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-08T12:57:10.987Z",
+      "jobId": "gh-groww-5048922101",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1087,
+      "candidatesTokens": 66,
+      "totalTokens": 1153,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-08T12:57:16.918Z",
+      "jobId": "gh-razorpaysoftwareprivatelimited-4759101005",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1085,
+      "candidatesTokens": 69,
+      "totalTokens": 1154,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-08T12:57:34.947Z",
+      "jobId": "gh-razorpaysoftwareprivatelimited-4761661005",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1085,
+      "candidatesTokens": 68,
+      "totalTokens": 1153,
       "success": true
     }
   ]
