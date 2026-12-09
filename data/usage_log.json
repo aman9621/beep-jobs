@@ -1,9 +1,9 @@
 {
   "summary": {
-    "totalCalls": 569,
-    "totalPromptTokens": 396777,
-    "totalCandidatesTokens": 27356,
-    "totalTokens": 424133
+    "totalCalls": 575,
+    "totalPromptTokens": 403341,
+    "totalCandidatesTokens": 27801,
+    "totalTokens": 431142
   },
   "calls": [
     {
@@ -2992,6 +2992,60 @@
       "promptTokens": 1085,
       "candidatesTokens": 68,
       "totalTokens": 1153,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-09T14:27:44.598Z",
+      "jobId": "gh-twilio-8355804",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1107,
+      "candidatesTokens": 63,
+      "totalTokens": 1170,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-09T14:27:50.262Z",
+      "jobId": "gh-twilio-8247112",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1110,
+      "candidatesTokens": 76,
+      "totalTokens": 1186,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-09T14:27:56.113Z",
+      "jobId": "gh-mongodb-7318466",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1062,
+      "candidatesTokens": 73,
+      "totalTokens": 1135,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-09T14:28:01.767Z",
+      "jobId": "gh-figma-6280488004",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1098,
+      "candidatesTokens": 69,
+      "totalTokens": 1167,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-09T14:28:07.558Z",
+      "jobId": "gh-razorpaysoftwareprivatelimited-4761648005",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1084,
+      "candidatesTokens": 80,
+      "totalTokens": 1164,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-09T14:28:13.180Z",
+      "jobId": "lever-paytm-c8082bf7-3201-492a-ac9e-dee0d1af7ed7",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1103,
+      "candidatesTokens": 84,
+      "totalTokens": 1187,
       "success": true
     }
   ]
