@@ -1,9 +1,9 @@
 {
   "summary": {
-    "totalCalls": 575,
-    "totalPromptTokens": 403341,
-    "totalCandidatesTokens": 27801,
-    "totalTokens": 431142
+    "totalCalls": 580,
+    "totalPromptTokens": 408797,
+    "totalCandidatesTokens": 28179,
+    "totalTokens": 436976
   },
   "calls": [
     {
@@ -3046,6 +3046,51 @@
       "promptTokens": 1103,
       "candidatesTokens": 84,
       "totalTokens": 1187,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-10T16:33:40.614Z",
+      "jobId": "gh-twilio-8003041",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1112,
+      "candidatesTokens": 67,
+      "totalTokens": 1179,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-10T16:34:12.177Z",
+      "jobId": "gh-mongodb-7318558",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1064,
+      "candidatesTokens": 81,
+      "totalTokens": 1145,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-10T16:34:18.676Z",
+      "jobId": "gh-zscaler-5262092007",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1095,
+      "candidatesTokens": 70,
+      "totalTokens": 1165,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-10T16:34:24.535Z",
+      "jobId": "lever-paytm-f860267a-efbe-4b99-917c-68131e65b562",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1075,
+      "candidatesTokens": 86,
+      "totalTokens": 1161,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-10T16:34:36.017Z",
+      "jobId": "lever-paytm-21b116ee-3e3b-4abe-a104-31f2a456ca4d",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1110,
+      "candidatesTokens": 74,
+      "totalTokens": 1184,
       "success": true
     }
   ]
