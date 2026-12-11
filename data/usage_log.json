@@ -1,9 +1,9 @@
 {
   "summary": {
-    "totalCalls": 580,
-    "totalPromptTokens": 408797,
-    "totalCandidatesTokens": 28179,
-    "totalTokens": 436976
+    "totalCalls": 583,
+    "totalPromptTokens": 412078,
+    "totalCandidatesTokens": 28408,
+    "totalTokens": 440486
   },
   "calls": [
     {
@@ -3091,6 +3091,33 @@
       "promptTokens": 1110,
       "candidatesTokens": 74,
       "totalTokens": 1184,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-11T17:48:35.526Z",
+      "jobId": "gh-mongodb-7318466",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1062,
+      "candidatesTokens": 73,
+      "totalTokens": 1135,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-11T17:48:41.516Z",
+      "jobId": "gh-figma-6223879004",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1106,
+      "candidatesTokens": 71,
+      "totalTokens": 1177,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-11T17:48:47.196Z",
+      "jobId": "lever-fampay-213870db-ddfd-4519-9a57-54691d89cca5",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1113,
+      "candidatesTokens": 85,
+      "totalTokens": 1198,
       "success": true
     }
   ]
