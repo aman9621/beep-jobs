@@ -1,9 +1,9 @@
 {
   "summary": {
-    "totalCalls": 584,
-    "totalPromptTokens": 413142,
-    "totalCandidatesTokens": 28489,
-    "totalTokens": 441631
+    "totalCalls": 588,
+    "totalPromptTokens": 417467,
+    "totalCandidatesTokens": 28784,
+    "totalTokens": 446251
   },
   "calls": [
     {
@@ -3127,6 +3127,42 @@
       "promptTokens": 1064,
       "candidatesTokens": 81,
       "totalTokens": 1145,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-14T17:00:19.196Z",
+      "jobId": "gh-toast-8410928",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1057,
+      "candidatesTokens": 80,
+      "totalTokens": 1137,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-14T17:00:25.225Z",
+      "jobId": "gh-zscaler-5196227007",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1106,
+      "candidatesTokens": 71,
+      "totalTokens": 1177,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-14T17:00:31.302Z",
+      "jobId": "lever-cred-3a967a7c-333b-439f-b5e5-5773489bcf20",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1106,
+      "candidatesTokens": 70,
+      "totalTokens": 1176,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-14T17:00:38.476Z",
+      "jobId": "lever-cred-3872db15-6c0d-4711-ad76-85bf935ded1f",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1056,
+      "candidatesTokens": 74,
+      "totalTokens": 1130,
       "success": true
     }
   ]
