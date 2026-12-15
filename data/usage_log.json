@@ -1,9 +1,9 @@
 {
   "summary": {
-    "totalCalls": 588,
-    "totalPromptTokens": 417467,
-    "totalCandidatesTokens": 28784,
-    "totalTokens": 446251
+    "totalCalls": 591,
+    "totalPromptTokens": 420698,
+    "totalCandidatesTokens": 29007,
+    "totalTokens": 449705
   },
   "calls": [
     {
@@ -3163,6 +3163,33 @@
       "promptTokens": 1056,
       "candidatesTokens": 74,
       "totalTokens": 1130,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-15T21:21:43.806Z",
+      "jobId": "gh-mongodb-7318466",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1062,
+      "candidatesTokens": 86,
+      "totalTokens": 1148,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-15T21:21:49.458Z",
+      "jobId": "gh-toast-8473481",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1087,
+      "candidatesTokens": 68,
+      "totalTokens": 1155,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-15T21:21:55.210Z",
+      "jobId": "gh-rubrik-8336677",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1082,
+      "candidatesTokens": 69,
+      "totalTokens": 1151,
       "success": true
     }
   ]
