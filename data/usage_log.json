@@ -1,9 +1,9 @@
 {
   "summary": {
-    "totalCalls": 591,
-    "totalPromptTokens": 420698,
-    "totalCandidatesTokens": 29007,
-    "totalTokens": 449705
+    "totalCalls": 596,
+    "totalPromptTokens": 426084,
+    "totalCandidatesTokens": 29386,
+    "totalTokens": 455470
   },
   "calls": [
     {
@@ -3190,6 +3190,51 @@
       "promptTokens": 1082,
       "candidatesTokens": 69,
       "totalTokens": 1151,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-16T13:16:46.173Z",
+      "jobId": "gh-mongodb-7318558",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1064,
+      "candidatesTokens": 75,
+      "totalTokens": 1139,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-16T13:17:00.393Z",
+      "jobId": "gh-airbnb-8491842",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1077,
+      "candidatesTokens": 82,
+      "totalTokens": 1159,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-16T13:17:06.245Z",
+      "jobId": "gh-toast-8348999",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1063,
+      "candidatesTokens": 80,
+      "totalTokens": 1143,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-16T13:17:12.033Z",
+      "jobId": "gh-groww-5079986101",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1092,
+      "candidatesTokens": 68,
+      "totalTokens": 1160,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-16T13:17:17.888Z",
+      "jobId": "lever-paytm-572e7bf8-6a5b-4393-b550-f66fa409fb02",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1090,
+      "candidatesTokens": 74,
+      "totalTokens": 1164,
       "success": true
     }
   ]
