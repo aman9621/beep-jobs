@@ -1,9 +1,9 @@
 {
   "summary": {
-    "totalCalls": 596,
-    "totalPromptTokens": 426084,
-    "totalCandidatesTokens": 29386,
-    "totalTokens": 455470
+    "totalCalls": 598,
+    "totalPromptTokens": 428251,
+    "totalCandidatesTokens": 29541,
+    "totalTokens": 457792
   },
   "calls": [
     {
@@ -3235,6 +3235,24 @@
       "promptTokens": 1090,
       "candidatesTokens": 74,
       "totalTokens": 1164,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-17T08:11:16.778Z",
+      "jobId": "gh-mongodb-7318466",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1062,
+      "candidatesTokens": 86,
+      "totalTokens": 1148,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-17T08:11:22.469Z",
+      "jobId": "gh-figma-6223879004",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1105,
+      "candidatesTokens": 69,
+      "totalTokens": 1174,
       "success": true
     }
   ]
