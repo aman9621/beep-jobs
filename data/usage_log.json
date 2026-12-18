@@ -1,9 +1,9 @@
 {
   "summary": {
-    "totalCalls": 598,
-    "totalPromptTokens": 428251,
-    "totalCandidatesTokens": 29541,
-    "totalTokens": 457792
+    "totalCalls": 601,
+    "totalPromptTokens": 431503,
+    "totalCandidatesTokens": 29774,
+    "totalTokens": 461277
   },
   "calls": [
     {
@@ -3253,6 +3253,33 @@
       "promptTokens": 1105,
       "candidatesTokens": 69,
       "totalTokens": 1174,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-18T07:52:42.579Z",
+      "jobId": "gh-mongodb-7318558",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1064,
+      "candidatesTokens": 82,
+      "totalTokens": 1146,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-18T07:52:48.401Z",
+      "jobId": "gh-rubrik-8492525",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1104,
+      "candidatesTokens": 79,
+      "totalTokens": 1183,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-18T07:52:54.007Z",
+      "jobId": "gh-razorpaysoftwareprivatelimited-4765352005",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1084,
+      "candidatesTokens": 72,
+      "totalTokens": 1156,
       "success": true
     }
   ]
