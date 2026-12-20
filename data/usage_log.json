@@ -1,9 +1,9 @@
 {
   "summary": {
-    "totalCalls": 603,
-    "totalPromptTokens": 433671,
-    "totalCandidatesTokens": 29928,
-    "totalTokens": 463599
+    "totalCalls": 604,
+    "totalPromptTokens": 434733,
+    "totalCandidatesTokens": 30014,
+    "totalTokens": 464747
   },
   "calls": [
     {
@@ -3298,6 +3298,15 @@
       "promptTokens": 1065,
       "candidatesTokens": 67,
       "totalTokens": 1132,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-20T07:44:17.740Z",
+      "jobId": "gh-mongodb-7318466",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1062,
+      "candidatesTokens": 86,
+      "totalTokens": 1148,
       "success": true
     }
   ]
