@@ -1,9 +1,9 @@
 {
   "summary": {
-    "totalCalls": 604,
-    "totalPromptTokens": 434733,
-    "totalCandidatesTokens": 30014,
-    "totalTokens": 464747
+    "totalCalls": 607,
+    "totalPromptTokens": 437985,
+    "totalCandidatesTokens": 30247,
+    "totalTokens": 468232
   },
   "calls": [
     {
@@ -3307,6 +3307,33 @@
       "promptTokens": 1062,
       "candidatesTokens": 86,
       "totalTokens": 1148,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-21T08:34:00.407Z",
+      "jobId": "gh-rubrik-8500149",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1079,
+      "candidatesTokens": 84,
+      "totalTokens": 1163,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-21T08:34:09.432Z",
+      "jobId": "lever-mindtickle-b60f985e-8624-4544-91da-643a87b6d601",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1112,
+      "candidatesTokens": 65,
+      "totalTokens": 1177,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-21T08:34:18.434Z",
+      "jobId": "lever-paytm-b5603813-c0a1-443a-8905-580b81b74afc",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1061,
+      "candidatesTokens": 84,
+      "totalTokens": 1145,
       "success": true
     }
   ]
