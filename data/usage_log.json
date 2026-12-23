@@ -1,9 +1,9 @@
 {
   "summary": {
-    "totalCalls": 609,
-    "totalPromptTokens": 440139,
-    "totalCandidatesTokens": 30416,
-    "totalTokens": 470555
+    "totalCalls": 611,
+    "totalPromptTokens": 442319,
+    "totalCandidatesTokens": 30559,
+    "totalTokens": 472878
   },
   "calls": [
     {
@@ -3352,6 +3352,24 @@
       "promptTokens": 1089,
       "candidatesTokens": 86,
       "totalTokens": 1175,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-23T08:29:03.328Z",
+      "jobId": "gh-gitlab-8916232002",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1095,
+      "candidatesTokens": 76,
+      "totalTokens": 1171,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-23T08:29:11.246Z",
+      "jobId": "gh-razorpaysoftwareprivatelimited-4759115005",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1085,
+      "candidatesTokens": 67,
+      "totalTokens": 1152,
       "success": true
     }
   ]
