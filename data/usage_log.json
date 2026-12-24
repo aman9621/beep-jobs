@@ -1,9 +1,9 @@
 {
   "summary": {
-    "totalCalls": 611,
-    "totalPromptTokens": 442319,
-    "totalCandidatesTokens": 30559,
-    "totalTokens": 472878
+    "totalCalls": 617,
+    "totalPromptTokens": 448791,
+    "totalCandidatesTokens": 31001,
+    "totalTokens": 479792
   },
   "calls": [
     {
@@ -3370,6 +3370,60 @@
       "promptTokens": 1085,
       "candidatesTokens": 67,
       "totalTokens": 1152,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-24T08:28:04.873Z",
+      "jobId": "gh-mongodb-7318558",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1064,
+      "candidatesTokens": 82,
+      "totalTokens": 1146,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-24T08:28:10.869Z",
+      "jobId": "gh-toast-8410928",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1060,
+      "candidatesTokens": 79,
+      "totalTokens": 1139,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-24T08:28:16.944Z",
+      "jobId": "gh-rubrik-8506024",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1089,
+      "candidatesTokens": 66,
+      "totalTokens": 1155,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-24T08:28:23.132Z",
+      "jobId": "gh-rubrik-8486852",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1090,
+      "candidatesTokens": 69,
+      "totalTokens": 1159,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-24T08:28:28.927Z",
+      "jobId": "gh-rubrik-8486849",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1084,
+      "candidatesTokens": 78,
+      "totalTokens": 1162,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-24T08:28:34.606Z",
+      "jobId": "gh-razorpaysoftwareprivatelimited-4764692005",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1085,
+      "candidatesTokens": 68,
+      "totalTokens": 1153,
       "success": true
     }
   ]
