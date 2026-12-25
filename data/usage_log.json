@@ -1,9 +1,9 @@
 {
   "summary": {
-    "totalCalls": 617,
-    "totalPromptTokens": 448791,
-    "totalCandidatesTokens": 31001,
-    "totalTokens": 479792
+    "totalCalls": 618,
+    "totalPromptTokens": 449867,
+    "totalCandidatesTokens": 31083,
+    "totalTokens": 480950
   },
   "calls": [
     {
@@ -3424,6 +3424,15 @@
       "promptTokens": 1085,
       "candidatesTokens": 68,
       "totalTokens": 1153,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-25T08:44:01.864Z",
+      "jobId": "gh-rubrik-8345283",
+      "model": "gemini-3.5-flash-lite",
+      "promptTokens": 1076,
+      "candidatesTokens": 82,
+      "totalTokens": 1158,
       "success": true
     }
   ]
